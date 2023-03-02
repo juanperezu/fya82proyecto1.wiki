@@ -1,1 +1,19 @@
-Juan Pérez
+# Proyecto Pedgógico de Aula
+
+**El motor Sterling**
+
+Por:
+1. Juan Pérez
+1. Juanito Limaña
+1. Pedro Navajas
+IE Fé y Alegría Aures
+
+**Materia: **
+
+Tecnología e informática.
+
+**Grado:** 08:02
+
+_**Medellin-Colombia**_
+
+_**2023**_
