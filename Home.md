@@ -1,5 +1,7 @@
 # Proyecto Pedgógico de Aula
 
+![Motor Sterling](https://github.com/juanperezu/fya82proyecto1/blob/main/sterling.jpg)
+
 **El motor Sterling**
 
 Por:
